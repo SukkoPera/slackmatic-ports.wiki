@@ -52,6 +52,7 @@ See http://wiki.mate-desktop.org/status:1.10:
 * mate-user-share
 * mate-utils
 * mozo
+  * Same for GTK+2/3
 * pluma
 * python-caja
   * Only for GTK+3

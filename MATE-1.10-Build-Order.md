@@ -22,7 +22,9 @@ See http://wiki.mate-desktop.org/status:1.10:
 * mate-panel
   * Depends on: libwnck (v3 for GTK+3)
 * mate-backgrounds
-* mate-themes
+  * Same for GTK+2/3
+* mate-themes-gtk3.x
+  * Only for GTK+3
 * mate-notification-daemon
 * mate-control-center
 * mate-screensaver
@@ -34,6 +36,7 @@ See http://wiki.mate-desktop.org/status:1.10:
 
 * atril
 * caja-dropbox
+  * Only for GTK+3
 * caja-extensions
 * engrampa
 * eom
@@ -51,3 +54,4 @@ See http://wiki.mate-desktop.org/status:1.10:
 * mozo
 * pluma
 * python-caja
+  * Only for GTK+3

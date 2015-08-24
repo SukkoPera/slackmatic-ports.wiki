@@ -3,18 +3,23 @@ See http://wiki.mate-desktop.org/status:1.10:
 ### Core Packages
 
 * mate-common
+  * Same for GTK+2/3
 * mate-desktop
 * libmatekbd
 * libmatemixer
+  * Same for GTK+2/3
 * libmateweather
 * mate-icon-theme
 * caja
+  * Depends on: libunique (v3 for GTK+3)
 * mate-polkit
 * marco
+  * Depends on: zenity
 * mate-settings-daemon
 * mate-session-manager
 * mate-menus
 * mate-panel
+  * Depends on: libwnck (v3 for GTK+3)
 * mate-backgrounds
 * mate-themes
 * mate-notification-daemon

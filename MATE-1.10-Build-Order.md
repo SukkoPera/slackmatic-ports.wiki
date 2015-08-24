@@ -10,6 +10,7 @@ See http://wiki.mate-desktop.org/status:1.10:
   * Same for GTK+2/3
 * libmateweather
 * mate-icon-theme
+  * Same for GTK+2/3
 * caja
   * Depends on: libunique (v3 for GTK+3)
 * mate-polkit
@@ -43,6 +44,7 @@ See http://wiki.mate-desktop.org/status:1.10:
 * mate-netspeed
 * mate-sensors-applet
 * mate-terminal
+  * Depends on: vte 2.90 (AKA up to 0.36.4)
 * mate-user-guide
 * mate-user-share
 * mate-utils

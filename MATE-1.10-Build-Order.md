@@ -36,8 +36,9 @@ See http://wiki.mate-desktop.org/status:1.10:
 ### Extra Packages
 
 * atril
+  * Depends on: webkitgtk
 * caja-dropbox
-  * Only for GTK+3
+  * Same for GTK+2/3
 * caja-extensions
 * engrampa
 * eom
@@ -48,7 +49,7 @@ See http://wiki.mate-desktop.org/status:1.10:
 * mate-netspeed
 * mate-sensors-applet
 * mate-terminal
-  * Depends on: vte 2.90 (AKA up to 0.36.4)
+  * Depends on: vte 2.90 (AKA up to 0.36.4) for GTK+3
 * mate-user-guide
 * mate-user-share
 * mate-utils
@@ -56,4 +57,4 @@ See http://wiki.mate-desktop.org/status:1.10:
   * Same for GTK+2/3
 * pluma
 * python-caja
-  * Only for GTK+3
+  * Same for GTK+2/3

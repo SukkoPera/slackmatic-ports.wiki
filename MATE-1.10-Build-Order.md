@@ -36,7 +36,7 @@ See http://wiki.mate-desktop.org/status:1.10:
 ### Extra Packages
 
 * atril
-  * Depends on: webkitgtk
+  * Depends on: webkitgtk 2.3.5, 2.7.x won't work
 * caja-dropbox
   * Same for GTK+2/3
 * caja-extensions

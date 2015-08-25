@@ -56,5 +56,6 @@ See http://wiki.mate-desktop.org/status:1.10:
 * mozo
   * Same for GTK+2/3
 * pluma
+  * --enable-python requires pygtksourceview
 * python-caja
   * Same for GTK+2/3

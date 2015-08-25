@@ -19,6 +19,7 @@ See http://wiki.mate-desktop.org/status:1.10:
 * mate-settings-daemon
 * mate-session-manager
 * mate-menus
+  * Same for GTK+2/3
 * mate-panel
   * Depends on: libwnck (v3 for GTK+3)
 * mate-backgrounds

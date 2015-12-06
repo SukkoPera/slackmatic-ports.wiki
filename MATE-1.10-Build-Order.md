@@ -32,6 +32,7 @@ See http://wiki.mate-desktop.org/status:1.10:
 * mate-media
 * mate-power-manager
 * mate-system-monitor
+  * Depends on: glibmm, cairomm, pangomm, atkmm, gtkmm
 
 ### Extra Packages
 

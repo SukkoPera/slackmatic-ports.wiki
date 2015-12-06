@@ -44,6 +44,7 @@ See http://wiki.mate-desktop.org/status:1.10:
 * engrampa
 * eom
 * mate-applets
+  * Dependes on: libcpupower (built from kernel sources, tools directory)
 * mate-icon-theme-faenza
 * mate-indicator-applet
 * mate-netbook

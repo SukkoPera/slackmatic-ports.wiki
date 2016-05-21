@@ -1,3 +1,5 @@
+This also works fine for MATE 1.12 and 1.14.
+
 See http://wiki.mate-desktop.org/status:1.10:
 
 ### Core Packages
@@ -48,7 +50,8 @@ See http://wiki.mate-desktop.org/status:1.10:
 * mate-icon-theme-faenza
 * mate-indicator-applet
 * mate-netbook
-* mate-netspeed
+* ~~mate-netspeed~~
+  * Removed since 1.14
 * mate-sensors-applet
 * mate-terminal
   * Depends on: vte 2.90 (AKA up to 0.36.4) for GTK+3

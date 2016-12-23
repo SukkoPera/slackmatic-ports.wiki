@@ -14,7 +14,7 @@ See http://wiki.mate-desktop.org/status:1.10:
 * mate-icon-theme
   * Same for GTK+2/3
 * caja
-  * Depends on: libunique (v3 for GTK+3)
+  * Depends on: libunique (v3 for GTK+3), exempi (optional)
 * mate-polkit
 * marco
   * Depends on: zenity

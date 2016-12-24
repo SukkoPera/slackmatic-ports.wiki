@@ -44,6 +44,7 @@ See http://wiki.mate-desktop.org/status:1.10:
 * caja-dropbox
   * Same for GTK+2/3
 * caja-extensions
+  * Depends on gupnp for uPNP sendto plugin, could not still build this
 * engrampa
 * eom
 * mate-applets

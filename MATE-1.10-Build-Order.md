@@ -34,7 +34,7 @@ See http://wiki.mate-desktop.org/status:1.10:
 * mate-media
 * mate-power-manager
 * mate-system-monitor
-  * Depends on: libgtop, libsigc++, glibmm, cairomm, pangomm, atkmm, gtkmm
+  * Depends on: libgtop?, libsigc++, glibmm, cairomm, pangomm, atkmm, gtkmm
   * Since 1.14 this is always GTK+3 and thus also depends on libwnck
 
 ### Extra Packages
@@ -59,6 +59,7 @@ See http://wiki.mate-desktop.org/status:1.10:
 * mate-user-guide
 * mate-user-share
 * mate-utils
+  * Depends on: libgtop
 * mozo
   * Same for GTK+2/3
 * pluma

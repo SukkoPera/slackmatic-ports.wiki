@@ -45,9 +45,8 @@ See http://wiki.mate-desktop.org/status:1.20 (Not working ATM):
 * mate-applets
   * Dependes on: libcpupower (built from kernel sources, tools directory)
 * mate-icon-theme-faenza
-* ~~mate-indicator-applet~~
-* ~~mate-netbook~~
 * mate-sensors-applet
+* mate-calc
 * mate-terminal
   * Depends on: vte 2.91 (AKA 0.38.x)
 * mate-user-share

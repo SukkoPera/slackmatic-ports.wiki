@@ -29,7 +29,7 @@ Changelog:
 * mate-power-manager
 * caja-dropbox
 * caja-extensions
-  * Depends on gupnp for uPNP sendto plugin, (still true?)
+  * Depends on gupnp for uPNP sendto plugin
 * python-caja
 
 RESTART X
